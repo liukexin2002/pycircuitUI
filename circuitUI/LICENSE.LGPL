@@ -1,0 +1,138 @@
+                    GNU LESSER GENERAL PUBLIC LICENSE
+                       Version 3, 29 June 2007
+
+ Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>
+ Everyone is permitted to copy and distribute verbatim copies
+ of this license document, but changing it is not allowed.
+
+
+This version of the GNU Lesser General Public License incorporates
+the terms and conditions of version 3 of the GNU General Public
+License, supplemented by the additional permissions listed below.
+
+  0. Additional Definitions.
+
+  As used herein, "this License" refers to version 3 of the GNU Lesser
+General Public License, and the "GNU GPL" refers to version 3 of the GNU
+General Public License.
+
+  "The Library" refers to a covered work governed by this License,
+other than an Application or a Combined Work as defined below.
+
+  An "Application" is any work that makes use of an interface provided
+by the Library, but which is not otherwise based on the Library.
+Defining a subclass of a class defined by the Library is deemed a mode
+of using an interface provided by the Library.
+
+  A "Combined Work" is a work produced by combining or linking an
+Application with the Library.  The particular source code of the
+Library is not necessarily part of the Combined Work, but the Combined
+Work must contain all of the Library's object code (or equivalent),
+and the Combined Work must be compiled or linked with the Library so
+that they form a single executable file.
+
+  A "work that uses the Library" means either the Library itself or
+an Application that links to the Library via a mechanism other than
+those defined in section 6 below.  The term "object code" is used to
+refer to the output of any compiler or linker tool.
+
+  1. Exception to Section 3 of the GNU GPL.
+
+  You may convey a covered work under sections 3 and 4 of this License
+without being bound by section 3 of the GNU GPL.
+
+  2. Conveying Modified Versions.
+
+  If you modify a copy of the Library, and, in your modifications, a
+facility refers to a function or data to be supplied by an Application
+that uses the facility (other than as an argument passed when the
+facility is invoked), then you may convey a copy of the modified
+version:
+
+   a) under this License, provided that you make a good faith effort to
+   ensure that, in the event an Application does not supply the
+   function or data, the facility still operates, and performs
+   whatever part of its purpose remains meaningful, or
+
+   b) under the GNU GPL, with none of the additional permissions of
+   this License applicable to that copy.
+
+  3. Object Code Incorporating Material from Library Header Files.
+
+  The object code form of an Application may incorporate material from
+a header file that is part of the Library.  You may convey such object
+code under terms of your choice, provided that, if the incorporated
+material is not limited to numerical parameters, data structure
+layouts and accessors, or small macros, inline functions and templates
+(ten or fewer lines in length), you do both of the following:
+
+   a) Give prominent notice with each copy of the object code that the
+   Library is used in it and that the Library and its use are
+   covered by this License.
+
+   b) Accompany the object code with a copy of the GNU GPL and this license
+   document.
+
+  4. Combining Libraries with Other Works.
+
+  You may combine or link a Covered Work with other works not governed
+by this License, and convey the resulting Combined Work under terms of
+your choice, provided that all the requirements of this License are met
+for the Covered Work and for the portions of the Combined Work that were
+produced from, or remain derived from, the Library.
+
+  5. Combined Works.
+
+  When conveying a Combined Work, you must comply with the terms and
+conditions of section 4 of this License for each portion of the
+Combined Work that was produced from, or remains derived from, the
+Library.  In addition:
+
+   a) Make it clear that the Combined Work contains parts of the Library,
+   and identify those parts.
+
+   b) Accompany the Combined Work with a copy of the GNU GPL and this
+   license document.
+
+   c) For a Combined Work that displays copyright notices during
+   execution, include the copyright notice for the Library among these
+   notices, as well as a reference directing the user to the copies of
+   the GNU GPL and this license document.
+
+   d) Do any one of the following:
+       0) Convey the Minimal Corresponding Source under the terms of this
+       License, in one of the ways described in section 6; or
+       1) Remove the Library from the Combined Work, and convey the
+       non-Library portions under one of the licenses mentioned in
+       section 4; or
+       2) Convey the Combined Work under the GNU GPL, with the exception
+       that you must also comply with the requirements of sections 4,
+       5, and 6 of this License (which do not apply to the GNU GPL).
+
+   e) If you modify the Library, you must cause the whole of the
+   Combined Work to be licensed under this License, so as to permit
+   recipients of the Combined Work to exercise their rights under this
+   License with respect to the Combined Work.
+
+  6. Revised Versions of the GNU Lesser General Public License.
+
+  The Free Software Foundation may publish revised and/or new versions
+of the GNU Lesser General Public License from time to time. Such new
+versions will be similar in spirit to the present version, but may
+differ in detail to address new problems or concerns.
+
+Each version is given a distinguishing version number.  If the
+Library as you received it specifies that a certain numbered version
+of the GNU Lesser General Public License "or any later version" applies
+to it, you have the option of following the terms and conditions either
+of that published version or of any later version published by the Free
+Software Foundation.  If the Library as you received it does not
+specify a version number of the GNU Lesser General Public License, you
+may choose any version of the GNU Lesser General Public License ever
+published by the Free Software Foundation.
+
+If the Library as you received it specifies that a proxy can decide
+whether future versions of the GNU Lesser General Public License shall
+apply, that proxy's public statement of acceptance of any version is
+permanent authorization for you to choose that version for the
+Library.
